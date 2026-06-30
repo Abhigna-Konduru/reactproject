@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    background:#f5f5f5;
+    padding:20px 0;
+}
+
+.mobile-screen{
+    width:375px;
+    height:812px;
+    background:#f5f5f5;
+    border:1px solid #e5e5e5;
+}
+
+.account-header{
+    background:#fff;
+    height:68px;
+    display:flex;
+    align-items:center;
+    padding:0 20px;
+    box-shadow:0 1px 2px rgba(0,0,0,0.08);
+}
+
+.account-header h2{
+    font-size:18px;
+    font-weight:500;
+    color:#222;
+}
+
+.profile-card{
+    display:flex;
+    align-items:flex-start;
+    padding:30px 20px 20px;
+    background:#f5f5f5;
+}
+
+.profile-image{
+    position:relative;
+}
+
+.profile-image img{
+    width:75px;
+    height:75px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.camera-btn{
+    position:absolute;
+    right:-3px;
+    bottom:0;
+    width:24px;
+    height:24px;
+    border:none;
+    border-radius:50%;
+    background:#6C25FF;
+    color:#fff;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.profile-info{
+    margin-left:18px;
+}
+
+.profile-info h3{
+    font-size:16px;
+    font-weight:600;
+    color:#222;
+    margin-bottom:6px;
+}
+
+.profile-info p{
+    font-size:14px;
+    color:#444;
+}
+
+.description{
+    margin:0 20px;
+    padding-bottom:18px;
+    font-size:14px;
+    color:#444;
+    line-height:1.6;
+    border-bottom:2px dashed #d8d8d8;
+}

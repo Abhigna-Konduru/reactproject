@@ -1,0 +1,61 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-screen {
+  width: 375px;
+  height: 812px;
+  background: #ffffff;
+  position: relative;
+  border: 1px solid #e8e8e8;
+}
+
+.landing-content {
+  position: absolute;
+  bottom: 40px;
+  left: 20px;
+  right: 20px;
+}
+
+.landing-content h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1d1d1d;
+  margin-bottom: 10px;
+}
+
+.landing-content p {
+  font-size: 18px;
+  color: #8a8a8a;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.create-btn {
+  width: 100%;
+  height: 46px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  height: 46px;
+  margin-top: 12px;
+  background: #D1D1F0; /* closer to Adobe XD */
+  color: #1d1d1d;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
